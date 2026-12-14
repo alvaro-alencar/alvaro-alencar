@@ -1,5 +1,7 @@
 # Álvaro Coelho de Alencar Neto
 
+[ORCID iD · 0009-0007-6971-5935](https://orcid.org/0009-0007-6971-5935) · [Research page / Página acadêmica](https://alvaro-alencar.github.io/)
+
 Independent researcher in Montes Claros, Brazil. I study quasiperiodic oscillatory integrals, small divisors and sharp regularity estimates. I use Lean 4 to check selected mathematical arguments.
 
 ## Research
